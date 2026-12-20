@@ -1,0 +1,87 @@
+{
+  "f1.png": {
+    "width": 4008,
+    "height": 2759,
+    "rgb_sha256": "5c90885c75d2dffbc074baee46a91c76fc48d3c972be75639e440392aa4c13f9"
+  },
+  "f2.png": {
+    "width": 3900,
+    "height": 2770,
+    "rgb_sha256": "6ad62931db7dba373a0c53441a2b5732f6effa528d50b437857fe8c44c116a98"
+  },
+  "f3.png": {
+    "width": 3900,
+    "height": 3810,
+    "rgb_sha256": "13442fd0878a681c6e7b4d1f94a6b523921336a009582dccfeb83c975099e24f"
+  },
+  "f4.png": {
+    "width": 3900,
+    "height": 3810,
+    "rgb_sha256": "660ff171377c12451a1af33b8ff6c8c2d993503d99a2028532cebcc00408bec8"
+  },
+  "f5.png": {
+    "width": 3900,
+    "height": 3810,
+    "rgb_sha256": "9fc59fdbe23ced426f64605d9c9b2c3ea9498e2c7be439b8af8a840d23c87399"
+  },
+  "f6.png": {
+    "width": 3900,
+    "height": 2310,
+    "rgb_sha256": "beb2ff8bfde264a4110905a82f319c146c917374f09755d507880b5566d77d55"
+  },
+  "f7.png": {
+    "width": 3900,
+    "height": 2310,
+    "rgb_sha256": "d83ffa93f96cf7e6d662c0bcf2d54b15d19304a18be337a75fe12993fe5598a4"
+  },
+  "f8.png": {
+    "width": 3900,
+    "height": 2310,
+    "rgb_sha256": "23fd37522457db05f82ffc0d344d5cab22c7514b32bb699deeaeba246946c3ce"
+  },
+  "f9.png": {
+    "width": 3900,
+    "height": 1380,
+    "rgb_sha256": "1529218efdc054511c43553362ce0206334d292f21e7f560295489b9fac57207"
+  },
+  "f10.png": {
+    "width": 3900,
+    "height": 1910,
+    "rgb_sha256": "7a989a8b8e7a0b4f19e98a7ee69164f192e04070dc59ce727e7216be168a48ad"
+  },
+  "f11.png": {
+    "width": 3900,
+    "height": 1500,
+    "rgb_sha256": "8672595d8ace57bfcae37191cd59129389657c9f462cb9df0ac20552a48ce54d"
+  },
+  "f12.png": {
+    "width": 3900,
+    "height": 1500,
+    "rgb_sha256": "e57312c73b99610eff5ff3f6888e9d1d0707543de96efe34dddac074cf9b73fd"
+  },
+  "f13.png": {
+    "width": 3900,
+    "height": 1500,
+    "rgb_sha256": "a612d54171b25d4dddb30bd35dc1b0eb9866579d1e60a5f897c13699e3c72b28"
+  },
+  "f14.png": {
+    "width": 3900,
+    "height": 2300,
+    "rgb_sha256": "4de35854aa83ac58812c9b3c73421d780a2e21b7c4da479e7ef4486aece42614"
+  },
+  "f15.png": {
+    "width": 3900,
+    "height": 2000,
+    "rgb_sha256": "eab24269d582c9964412714e819e5c7faeb0518a381137e7c0aa710a271763a5"
+  },
+  "f16.png": {
+    "width": 3900,
+    "height": 3200,
+    "rgb_sha256": "745d047b1f7fdee67a00db13c88cecd1fa898cb2dfaec8ce3134171d3ddf490a"
+  },
+  "f17.png": {
+    "width": 3900,
+    "height": 2760,
+    "rgb_sha256": "b437bc2ed37822ea2d41cdac2d150d24eef2aecbbd96c292b3ce97347267862a"
+  }
+}

@@ -1,0 +1,2 @@
+# Keep file bytes identical across platforms for data.sha256 verification.
+* -text
